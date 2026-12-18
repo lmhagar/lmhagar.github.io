@@ -9,4 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-A version of my CV from November 2026 is available [here](LukeHagarCV_Nov26.pdf).
+A version of my CV from December 2026 is available [here](LukeHagarCV_Dec26.pdf).
